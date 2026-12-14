@@ -1,0 +1,683 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Loxia AI WA Marketing 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: loxia-ai-wa-marketing\n"
+
+#: loxia-ai-wa-marketing.php:45
+msgid "Every 5 Minutes (Loxia WA Marketing)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:21
+msgid "Loxia WhatsApp Marketing"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:22
+msgid "WhatsApp AI"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:103
+msgid "Copied"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:170
+msgid "Connection failed"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:268 includes/class-loxia-wm-frontend.php:121
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:272 includes/class-loxia-wm-frontend.php:125
+msgid "Hi! I have a question about {post_title} ({page_url})"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:273 includes/class-loxia-wm-frontend.php:272
+msgid "Hi {customer_name}! Thanks for contacting {site_name}. We received your request and our AI assistant is ready to help you right here on WhatsApp."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:278 includes/class-loxia-wm-woocommerce.php:74
+msgid "Receive order updates and cart reminders on WhatsApp & SMS"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:280 includes/class-loxia-wm-woocommerce.php:373
+msgid "Hi {customer_name}! You left items in your cart on {shop_name}:\\n\\n{products}\\n\\nComplete your order in 1 click:\\n{checkout_url}"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:287 includes/class-loxia-wm-woocommerce.php:489
+msgid "Hi {customer_name}, thanks for your order #{order_id} ({order_total}) on {shop_name}! We are preparing it now."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:288 includes/class-loxia-wm-woocommerce.php:494
+msgid "Great news {customer_name}! Your order #{order_id} on {shop_name} has been completed/shipped."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:289 includes/class-loxia-wm-woocommerce.php:499
+msgid "Hi {customer_name}, your order #{order_id} on {shop_name} is currently on hold awaiting payment."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:290 includes/class-loxia-wm-woocommerce.php:504
+msgid "Hi {customer_name}, your order #{order_id} on {shop_name} has been cancelled. Reply here if you need help!"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:304
+msgid "WhatsApp Cloud First + SMS Fallback (Recommended)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:305
+msgid "WhatsApp Cloud API Only"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:306
+msgid "SMS Only"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:309
+msgid "Bottom Right (Standard)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:310
+msgid "Bottom Left (Best if Loxia Chat is Bottom Right)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:313
+msgid "WhatsApp Green (#25D366)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:314
+msgid "Architectural Black (#09090b)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:317
+msgid "Show on Desktop & Mobile"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:318
+msgid "Desktop Only"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:350
+msgid "Loxia Connected"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:350
+msgid "Not Connected"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:355
+msgid "Meta Cloud API Active"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:355
+msgid "Meta Cloud Not Linked"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:359
+msgid "SMS Ready"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:359
+msgid "SMS Off"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:382
+msgid "Connect WhatsApp in 1 Click"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:383
+msgid "Meta Embedded Signup (1,000 free chats/mo)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:392
+msgid "Get API Key / Widget ID"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:393
+msgid "Works on any WordPress site or store"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:402
+msgid "WhatsApp AI &amp; Whisper"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:403
+msgid "AI prompts, voice notes &amp; bookings"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:416
+msgid "Balance: %d Credits"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:418
+msgid "Billing &amp; Plan"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:422
+msgid "Top up credits &amp; view usage logs"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:434
+msgid "WordPress Leads"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:438
+msgid "Checkouts Tracked"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:442
+msgid "Recoveries Dispatched"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:446
+msgid "Recovered Revenue"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:455
+msgid "How It Works &amp; Setup"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:458
+msgid "Connection &amp; Channels"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:461
+msgid "WordPress &amp; Shortcodes"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:464
+msgid "WooCommerce &amp; Carts"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:467
+msgid "Leads &amp; Recovery Log"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:475
+msgid "What This Plugin Does For Your Site"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:476
+msgid "Unlike simple click-to-chat icons, Loxia AI sends real automated WhatsApp messages (via Meta Cloud API v22.0) and SMS alerts directly from your WordPress site or WooCommerce store, then lets your Loxia AI Assistant handle replies 24/7."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:481
+msgid "All WordPress Sites"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:482
+msgid "1. Lead Capture &amp; Buttons"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:483
+msgid "Works on any website (agencies, clinics, hotels, blogs) even without WooCommerce:"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:485
+msgid "Floating WhatsApp launcher pre-filled with the current page or product."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:486
+msgid "Lead form shortcode: visitor enters phone &amp; gets an instant automatic WhatsApp Cloud API welcome message."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:487
+msgid "Replies go straight into your Loxia AI WhatsApp Inbox (with Whisper voice note AI &amp; booking)."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:490
+msgid "Configure Buttons &amp; Forms"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:495
+msgid "WooCommerce Stores"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:496
+msgid "2. Cart Recovery &amp; Orders"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:497
+msgid "Activates automatically when WooCommerce is installed:"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:499
+msgid "Captures phone numbers live at Checkout (Classic &amp; Blocks) with GDPR opt-in."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:500
+msgid "Sends automatic reminders after X minutes with a 1-click cart restore link and optional coupon."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:501
+msgid "Sends real-time WhatsApp/SMS updates on Processing, Completed, On-Hold, or Cancelled orders."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:504
+msgid "Configure WooCommerce"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:509
+msgid "Cloud API + SMS"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:510
+msgid "3. How Messages Are Sent"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:511
+msgid "Two modes work side by side:"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:513
+msgid "With Loxia API Key: Server-side Meta WhatsApp Cloud API (1,000 free monthly service chats) + automatic SMS fallback if WhatsApp fails."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:514
+msgid "With Business Phone only: Classic wa.me click-to-chat button on your site."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:515
+msgid "Shared Account: If you already use the Loxia Voice &amp; Chat plugin, both share the exact same Loxia account &amp; credits."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:518
+msgid "Connect Loxia Account"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:522
+msgid "3-Step Quick Start"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:527
+msgid "Link WhatsApp on Loxia AI"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:528
+msgid "Open Integrations on loxiaai.com and connect your official Meta WhatsApp Business number in 1 click."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:530
+msgid "Open Integrations"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:535
+msgid "Paste API Key or Widget ID"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:536
+msgid "Go to Connection &amp; Channels, paste your key, add your E.164 WhatsApp number, and click Save &amp; Sync."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:538
+msgid "Go to Connection Tab"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:543
+msgid "Publish Shortcode or Recovery"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:544
+msgid "Paste [loxia_whatsapp_lead_form] on any contact/landing page, or enable Cart Recovery in WooCommerce."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:546
+msgid "Get Shortcodes"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:554
+msgid "Embeds a complete opt-in lead form (Name, WhatsApp Number, Note) on any WordPress page. Sends an automatic WhatsApp welcome message and logs the lead."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:556 includes/class-loxia-wm-admin.php:563 includes/class-loxia-wm-admin.php:631 includes/class-loxia-wm-admin.php:651 includes/class-loxia-wm-admin.php:658
+msgid "Copy"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:561
+msgid "Places an inline WhatsApp CTA button anywhere inside posts or landing pages, auto-prefilled with the page/product name."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:575
+msgid "Loxia AI &amp; Meta Cloud API Connection"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:576
+msgid "Paste your Loxia API Key or Agent/Widget ID to enable automated server-side WhatsApp Cloud API &amp; SMS delivery. Saving automatically syncs with Loxia AI."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:584
+msgid "Connected to Loxia Account: %s"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:591
+msgid "Meta WhatsApp Cloud API is active (%s). "
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:591
+msgid "Verified"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:593
+msgid "Meta WhatsApp Cloud API is not linked yet on loxiaai.com/dashboard/integrations. "
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:595
+msgid "SMS Fallback is ready."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:595
+msgid "SMS Fallback is currently inactive."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:599
+msgid "Manage Meta Cloud"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:604
+msgid "Not synced yet — paste your Loxia API Key or Widget ID below"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:605
+msgid "Already using the Loxia AI Voice &amp; Chat plugin on this site? You can paste the same Widget ID (or your account API Key) to keep everything on one shared account and credit balance."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:607
+msgid "Get API Key"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:613
+msgid "Loxia API Key or Agent / Widget ID"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:615
+msgid "Found in Loxia Dashboard &rarr; Settings &rarr; API Keys (or copy your Chat Widget ID)."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:618
+msgid "WhatsApp Business Number (E.164)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:620
+msgid "Include country code (e.g. +39...). Used for floating/inline wa.me buttons."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:623
+msgid "Dispatch Channel Strategy"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:625
+msgid "Choose whether automated messages try Meta WhatsApp Cloud first and fall back to SMS."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:628
+msgid "Store Secret Key (Auto-Generated)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:633
+msgid "Used to sign all automated message dispatches between this site and Loxia AI."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:642
+msgid "WordPress Button &amp; Lead Capture Form"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:643
+msgid "Works on every WordPress site (no WooCommerce required). Display a floating WhatsApp launcher or embed shortcodes inside Elementor, Gutenberg, or any page."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:649
+msgid "Lead capture form with instant automated WhatsApp/SMS welcome message."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:656
+msgid "Inline CTA button pre-filled with current page/post/product details."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:664
+msgid "Enable Floating WhatsApp Button"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:665
+msgid "Opens WhatsApp pre-filled with current page/post or product context. Smart anti-overlap: if the Loxia Voice/Chat widget is active in the same corner, this button automatically stacks cleanly above it (and hides when chat opens)."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:676
+msgid "Button Label"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:680
+msgid "Button Position"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:684
+msgid "Button Style"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:688
+msgid "Mobile Visibility"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:694
+msgid "Pre-filled Button Message Template"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:696
+msgid "Placeholders: {post_title}, {product_name}, {product_price}, {page_url}, {site_name}."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:700
+msgid "Auto-Welcome Message for [loxia_whatsapp_lead_form]"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:702
+msgid "Sent automatically via Meta Cloud API / SMS when a visitor submits [loxia_whatsapp_lead_form]. Placeholders: {customer_name}, {site_name}, {note}, {page_url}."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:712
+msgid "WooCommerce Abandoned Cart Recovery"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:713
+msgid "Captures checkout phone numbers with GDPR opt-in and sends 1-click cart recovery links on WhatsApp &amp; SMS."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:717
+msgid "WooCommerce Active"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:717
+msgid "WooCommerce Optional (Not Active)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:724
+msgid "WooCommerce is not active on this site"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:725
+msgid "These e-commerce settings stay dormant until WooCommerce is installed. You can already use the WordPress Lead Form and WhatsApp Buttons from the previous tab."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:727
+msgid "Go to WordPress Tab"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:733
+msgid "Enable Abandoned Cart Recovery"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:734
+msgid "Tracks incomplete checkouts (Classic &amp; Blocks) and dispatches recovery messages via WP-Cron after the configured delay."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:745
+msgid "Show Checkout Opt-In Checkbox (GDPR)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:746
+msgid "Adds a consent checkbox on WooCommerce Checkout for WhatsApp &amp; SMS order/cart messages."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:757
+msgid "Recovery Delay (Minutes)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:761
+msgid "Auto-Apply WooCommerce Coupon Code (Optional)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:767
+msgid "Checkout Opt-In Label"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:772
+msgid "Cart Recovery Message Template"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:774
+msgid "Placeholders: {customer_name}, {shop_name}, {products}, {checkout_url}, {discount_code}"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:781
+msgid "WooCommerce Order Status Notifications"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:782
+msgid "Send instant WhatsApp Cloud API &amp; SMS updates whenever an order status changes. Placeholders: {customer_name}, {order_id}, {order_total}, {order_status}, {shop_name}."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:787
+msgid "Order Processing (Confirmed)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:794
+msgid "Order Completed / Shipped"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:801
+msgid "Order On-Hold (Awaiting Payment)"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:808
+msgid "Order Cancelled"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:834
+msgid "Settings across all tabs are saved together and synced with Loxia AI."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:835
+msgid "Save Settings &amp; Sync Loxia AI"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:842
+msgid "Recent WordPress Leads &amp; WooCommerce Recovery Log"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:843
+msgid "Shows the last 10 leads captured from [loxia_whatsapp_lead_form] and the last 10 WooCommerce checkout recovery sessions."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:850
+msgid "WordPress Lead"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:851
+msgid "WhatsApp"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:852
+msgid "Note"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:853 includes/class-loxia-wm-admin.php:882
+msgid "Status"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:854
+msgid "Date"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:873
+msgid "No leads or checkouts captured yet. Leads from [loxia_whatsapp_lead_form] and WooCommerce checkouts will appear here automatically."
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:879
+msgid "Checkout Customer"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:880
+msgid "Phone"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:881
+msgid "Total"
+msgstr ""
+
+#: includes/class-loxia-wm-admin.php:883
+msgid "Updated"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:39
+msgid "Sending..."
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:40
+msgid "Could not send request. Please check your WhatsApp number."
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:174
+msgid "Ask on WhatsApp"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:176
+msgid "Hi! I would like info about {post_title}"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:208
+msgid "Get an instant reply on WhatsApp"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:209
+msgid "Continue on WhatsApp"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:210
+msgid "I agree to receive a WhatsApp / SMS reply regarding this request."
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:224
+msgid "Your Name"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:225
+msgid "WhatsApp Number (+39...)"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:226
+msgid "How can we help?"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:252
+msgid "Please accept WhatsApp contact permission."
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:257
+msgid "Please enter a valid WhatsApp phone number including country code."
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:276 includes/class-loxia-wm-woocommerce.php:410
+msgid "there"
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:332
+msgid "Hi! I just submitted my request on your website."
+msgstr ""
+
+#: includes/class-loxia-wm-frontend.php:336
+msgid "Thanks! Check your WhatsApp — we just sent you a confirmation."
+msgstr ""
+
+#: includes/class-loxia-wm-woocommerce.php:400
+msgid "your selected items"
+msgstr ""

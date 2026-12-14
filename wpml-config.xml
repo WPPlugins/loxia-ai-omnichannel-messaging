@@ -1,0 +1,13 @@
+<wpml-config>
+    <admin-texts>
+        <key name="loxia_wm_float_label" />
+        <key name="loxia_wm_float_prefill" />
+        <key name="loxia_wm_lead_welcome_tpl" />
+        <key name="loxia_wm_optin_checkbox_label" />
+        <key name="loxia_wm_cart_template" />
+        <key name="loxia_wm_tpl_processing" />
+        <key name="loxia_wm_tpl_completed" />
+        <key name="loxia_wm_tpl_on_hold" />
+        <key name="loxia_wm_tpl_cancelled" />
+    </admin-texts>
+</wpml-config>

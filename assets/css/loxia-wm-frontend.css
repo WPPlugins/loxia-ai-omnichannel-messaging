@@ -1,0 +1,167 @@
+.loxia-wm-float {
+    position: fixed;
+    bottom: 22px;
+    z-index: 9985;
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.3;
+    text-decoration: none !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    transition: transform 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
+}
+
+.loxia-wm-float.loxia-wm-stacked {
+    bottom: 112px;
+}
+
+.loxia-wm-float.loxia-wm-hidden-under-chat {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transform: translateY(10px) scale(0.95);
+}
+
+.loxia-wm-float:hover {
+    transform: translateY(-2px);
+}
+
+.loxia-wm-pos-right {
+    right: 22px;
+}
+
+.loxia-wm-pos-left {
+    left: 22px;
+}
+
+.loxia-wm-theme-green,
+.loxia-wm-btn-green {
+    background: #25D366;
+    color: #ffffff !important;
+    border: 1px solid #1ebc59;
+}
+
+.loxia-wm-theme-dark,
+.loxia-wm-btn-dark {
+    background: #09090b;
+    color: #ffffff !important;
+    border: 1px solid #27272a;
+}
+
+.loxia-wm-inline-btn {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.3;
+    text-decoration: none !important;
+}
+
+.loxia-wm-icon {
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.loxia-wm-lead-form {
+    max-width: 460px;
+    padding: 20px;
+    border: 1px solid #e4e4e7;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #09090b;
+}
+
+.loxia-wm-lead-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.loxia-wm-lead-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.loxia-wm-lead-input {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #d4d4d8;
+    border-radius: 4px;
+    font-size: 13.5px;
+    background: #ffffff;
+    color: #09090b;
+    box-sizing: border-box;
+}
+
+.loxia-wm-lead-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 12px;
+    color: #52525b;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.loxia-wm-lead-consent input {
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.loxia-wm-lead-submit {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 18px;
+    background: #09090b;
+    color: #ffffff;
+    border: 1px solid #09090b;
+    border-radius: 4px;
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.loxia-wm-lead-submit:hover {
+    background: #27272a;
+}
+
+.loxia-wm-lead-feedback {
+    margin-top: 10px;
+    font-size: 12.5px;
+}
+
+.loxia-wm-lead-feedback.is-ok {
+    color: #15803d;
+}
+
+.loxia-wm-lead-feedback.is-err {
+    color: #b91c1c;
+}
+
+@media (max-width: 767px) {
+    .loxia-wm-hide-mobile {
+        display: none !important;
+    }
+    .loxia-wm-float {
+        bottom: 16px;
+    }
+    .loxia-wm-float.loxia-wm-stacked {
+        bottom: 102px;
+    }
+    .loxia-wm-pos-right {
+        right: 16px;
+    }
+    .loxia-wm-pos-left {
+        left: 16px;
+    }
+}
